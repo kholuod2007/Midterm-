@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>متجر بسيط</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Tahoma", sans-serif;
+            background: #f7f7f7;
+        }
+
+        /* شريط أعلى الصفحة */
+        .header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        /* شبكة المنتجات */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        /* صندوق المنتج */
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .title {
+            margin: 15px 0 10px;
+            font-size: 20px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .price {
+            font-size: 18px;
+            color: #27ae60;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            background: #3498db;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #2980b9;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="header">متجري الإلكتروني</div>
+
+    <div class="products">
+
+        <div class="card">
+    <img src="a.jpg" alt="ايفون 15 برو">
+    <div class="title">ايفون 15 برو الوردي</div>
+    <div class="price">2990 ريال</div>
+    <a class="btn" href="#">إضافة للسلة</a>
+</div>
+
+<div class="card">
+    <img src="b.jpg" alt="شاشة 60 بوصة">
+    <div class="title">شاشة عرض 60 بوصة</div>
+    <div class="price">5495 ريال</div>
+    <a class="btn" href="#">إضافة للسلة</a>
+</div>
+
+<div class="card">
+    <img src="c.jpg" alt="خلاط يدوي">
+    <div class="title">خلاط يدوي</div>
+    <div class="price">120 ريال</div>
+    <a class="btn" href="#">إضافة للسلة</a>
+</div>
+
+    </div>
+
+</body>
+</html>
